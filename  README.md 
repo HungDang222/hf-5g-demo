@@ -1,0 +1,5 @@
+# 5G Channel Estimation Demo
+Dự án giảm nhiễu sóng OFDM sử dụng CNN + Knowledge Distillation.
+- Input: Pilot signals (612x14).
+- Output: Predicted channel matrix.
+- Features: Adversarial robustness test với PGD.
